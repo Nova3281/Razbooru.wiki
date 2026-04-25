@@ -1,28 +1,31 @@
-Welcome to Razbooru! Razbooru is a portable, heavily modernized image board viewer designed to let you browse multiple Booru-style websites (like Danbooru, e621, Gelbooru, and more) simultaneously from a single, unified interface.
+# Welcome to Razbooru! 
 
-🚀 First-Time SetupGetting started with Razbooru is incredibly easy. Because it is a portable web app, there is no installation required!
-Extract the Folder: Unzip the downloaded Razbooru folder anywhere on your PC.
-Run the Launcher: Double-click the Launch.bat file.
-Let it configure: The first time you run this, a small terminal window will appear. It will automatically configure a secure, isolated Chrome profile (raz_profile) on your computer and load the anyOS security bypass extension.
-Browse! The Razbooru interface will open in a clean, standalone App Window.
+Razbooru is a portable, heavily modernized image board viewer designed to let you browse multiple Booru-style websites (like Danbooru, e621, Gelbooru, and more) simultaneously from a single, unified interface.
 
-Note: Razbooru runs entirely locally on your machine. Your API keys and search history are saved securely in the raz_profile folder alongside the app, meaning you can easily put the whole folder on a USB drive and take it anywhere!
+🚀 First-Time Setup
+Getting started with Razbooru is incredibly easy. Because it is a portable web app, there is no installation required!
+1. Extract the Folder: Unzip the downloaded Razbooru folder anywhere on your PC.
+2. Run the Launcher: Double-click the Launch.bat file.
+3. Let it configure: The first time you run this, a small terminal window will appear. It will automatically configure a secure, isolated Chrome profile (raz_profile) on your computer and load the anyOS security bypass extension.
+4. Browse! The Razbooru interface will open in a clean, standalone App Window.
+
+_Note: Razbooru runs entirely locally on your machine. Your API keys and search history are saved securely in the raz_profile folder alongside the app, meaning you can easily put the whole folder on a USB drive and take it anywhere!_
 
 🔍 How to Search & Filter
 The left sidebar contains all your search and filter tools.
-Search: Enter tags separated by spaces (e.g., blue_sky cloudy).
-Exclude: Enter tags you don't want to see here (e.g., guro scat).
-Highest Rating: Quickly switch your safety threshold between Safe, Questionable, and Explicit.
-Score & Favs: Set a minimum threshold to only see the highest-quality posts.
-Date Range: Filter images by when they were originally uploaded to the server.
+* Search: Enter tags separated by spaces (e.g., blue_sky cloudy).
+* Exclude: Enter tags you don't want to see here (e.g., guro scat).
+* Highest Rating: Quickly switch your safety threshold between Safe, Questionable, and Explicit.
+* Score & Favs: Set a minimum threshold to only see the highest-quality posts.
+* Date Range: Filter images by when they were originally uploaded to the server.
 
-Applying Filters: Once you've set your tags and parameters, simply click the red "🔍 Apply Search / Filters" button (or press Enter in any text field) to begin downloading the gallery.
+**Applying Filters:** Once you've set your tags and parameters, simply click the red "🔍 Apply Search / Filters" button (or press Enter in any text field) to begin downloading the gallery.
 
 🖼️ Navigation & Viewing
 Razbooru is built for speed and seamless browsing:
-Arrow Keys: Use Left and Right (or , and .) to effortlessly flip through your loaded images and videos.
-Middle Mouse Click: Click your middle mouse button (scroll wheel) to toggle zoom on an image.
-Top Bar Scrolling: Hover over the top thumbnail bar and use your scroll wheel to quickly scan through hundreds of loaded images at once.
+* Arrow Keys: Use Left and Right (or , and .) to effortlessly flip through your loaded images and videos.
+* Middle Mouse Click: Click your middle mouse button (scroll wheel) to toggle zoom on an image.
+* Top Bar Scrolling: Move your mouse to the top and a thumbnail bar will appear. Hover over the top thumbnail bar and use your scroll wheel to quickly scan through hundreds of loaded images at once.
 
 ⚙️ Sites & Data Management
 To access your API keys and site lists, click the Settings button in the top left corner.
